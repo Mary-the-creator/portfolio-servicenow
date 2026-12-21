@@ -49,4 +49,4 @@
 ## Também
 Preparei um treinamento não técnico de ServiceNow para colaboradores (solicitações, filtros, portais, relatórios, SLA e painéis).
 
-> Projeto desenvolvido na Agro Amazônia. Telas recriadas para portfólio, com a identidade da empresa e dados fictícios; trechos de código, quando há, foram reescritos e resumidos e não são o código de produção.
+> Projeto desenvolvido na Agro Amazônia. Telas recriadas para portfólio no padrão visual do ConectAA, com dados fictícios; trechos de código, quando há, foram reescritos e resumidos e não são o código de produção.
